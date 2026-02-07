@@ -1,0 +1,20 @@
+a=5
+b=4
+c=a + b
+print(c)
+d='bes'
+e='altı'
+print(d+e)
+tuple
+set
+
+import random
+r=random.randint(1,6)
+print(r)
+print(r)
+
+if r%2==0:
+    print('gs kazandı')
+else:
+    print(r)
+    print('fener kazandı')
